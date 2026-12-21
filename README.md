@@ -2,7 +2,7 @@
 <img width="2056" height="765" alt="Build, Break, Learn, Repeat" src="https://github.com/user-attachments/assets/594394ad-10c2-4095-abc4-2e772cc487db" />
 </p>
 <h1 align="center">Hi 👋, I'm Sai Vinay Potluri</h1>
-<h3 align="center">A passionate Generative AI Engineer. I build production **multi-agent LLM platforms**, **real-time backend infrastructure**, and **full-stack  apps**</h3>
+<h3 align="center">A passionate Generative AI Engineer. I build production multi-agent LLM platforms, real-time backend infrastructure, and full-stack  apps</h3>
 
 - 💬 Ask me about **Generative AI**
 
